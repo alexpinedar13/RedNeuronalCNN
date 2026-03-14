@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Detección Multiclase de Lesiones Cutáneas mediante Redes Neuronales Convolucionales (CNN)
 
 ## Contexto
@@ -66,3 +67,7 @@ Para instalar las dependencias necesarias, ejecute:
 ```bash
 pip install -r requirements.txt
 ```
+=======
+# RedNeuronalCNN
+Entrenamiento de una red con CNN para aprendizaje profundo
+>>>>>>> adec89ed3b056ae0802d42ca81b837a3d6988a1d
